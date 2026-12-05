@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.block {
+    flex-grow: 1;
+    border: 0.05px solid black;
+    background-color: white;
+}
+
+.colored {
+    background-color: red;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: black;
+    border: 0.05px solid rebeccapurple;
+}
+
+.pad {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    height: 800px;
+}
+
+.row {
+    display: flex;
+    flex-grow: 1;
+}
