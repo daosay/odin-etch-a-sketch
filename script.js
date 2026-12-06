@@ -23,8 +23,15 @@ function colorBlock() {
     const block = document.querySelectorAll(".block");
 
     block.forEach(elem =>  elem.addEventListener("mouseover", () => {
-        elem.classList.add("colored");
+        elem.style.backgroundColor = getRandomColor();
     }));
+}
+
+function getRandomColor() {
+    const R = Math.floor(Math.random() * 256).toString(16).padStart(2, '0');
+    const G = Math.floor(Math.random() * 256).toString(16).padStart(2, '0');
+    const B = Math.floor(Math.random() * 256).toString(16).padStart(2, '0');
+    return `#${R}${G}${B}`;
 }
 
 const btn = document.querySelector("button");
