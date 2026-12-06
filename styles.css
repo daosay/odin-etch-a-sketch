@@ -18,11 +18,21 @@
 
 body {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 20px;
     background-color: black;
     border: 0.05px solid rebeccapurple;
+}
+
+button {
+    border: rebeccapurple;
+    background-color: darkgray;
+    color: black;
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin-bottom: 20px;
 }
 
 .pad {

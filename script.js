@@ -1,6 +1,9 @@
 const pad = document.querySelector(".pad");
 
 function drawPad(padSize) {
+    
+    pad.replaceChildren();
+    
     for( let i = 0; i < padSize; i++) {
         const divRow = document.createElement("div");
         divRow.setAttribute("class", "row");
@@ -21,10 +24,17 @@ function colorBlock() {
 
     block.forEach(elem =>  elem.addEventListener("mouseover", () => {
         elem.classList.add("colored");
-        /* elem.style.backgroundColor = "red"; */
     }));
 }
 
+const btn = document.querySelector("button");
 drawPad(16);
+btn.addEventListener("click", () => {
+    
+    let imput;
+    do{
+        imput = prompt("Enter a grid size between 16 and 100.");
+    }while (imput < 16 || imput > 100);
 
-console.log("Hello!");
+    drawPad(Number(imput));
+});
