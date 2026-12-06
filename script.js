@@ -12,6 +12,17 @@ function drawPad(padSize) {
         }
     pad.appendChild(divRow);
     }    
+
+    colorBlock(); 
+}
+
+function colorBlock() {
+    const block = document.querySelectorAll(".block");
+
+    block.forEach(elem =>  elem.addEventListener("mouseover", () => {
+        elem.classList.add("colored");
+        /* elem.style.backgroundColor = "red"; */
+    }));
 }
 
 drawPad(16);
